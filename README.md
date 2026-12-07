@@ -2,7 +2,7 @@
 
 ## Travaux pratiques de deep learning
 
-Trois travaux en Python et PyTorch abordent la classification à partir de données différentes. Le dépôt de ces TP est privé.
+Trois travaux en Python et PyTorch abordent la classification à partir de données différentes.
 
 | Travail | Objectif | Méthode |
 | --- | --- | --- |
