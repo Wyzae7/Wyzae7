@@ -10,6 +10,8 @@ Trois travaux en Python et PyTorch abordent la classification à partir de donn�
 | TP3 · Classification d’images | Prédire la catégorie d’une image | Réseau convolutif et modèle ResNet-50 préentraîné |
 | TP4 · Analyse de sentiments | Classer un avis de cinéma IMDb comme positif ou négatif | Représentations de mots GloVe et réseau récurrent LSTM |
 
+[Ouvrir le dépôt des TP](https://github.com/Wyzae7/deep-learning-tps)
+
 ## KeyScan · Recherche dans les dossiers à différents formats 
 
 Projet de master à Centrale Nantes en groupe. L’objectif général de ce projet est de développer un outil permettant de détecter, dans des fichiers de format différents (pdf, jpeg, ...), la présence de mots-clé issus d’une liste pré-établie. 
